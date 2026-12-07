@@ -1,0 +1,38 @@
+# Build directories & CMake artifacts
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+_deps/
+
+# Compiled binaries & debug symbols
+*.exe
+*.dll
+*.lib
+*.exp
+*.obj
+*.o
+*.a
+*.so
+*.dylib
+*.pdb
+*.ilk
+x4-analyzer
+x4-analyzer-tests
+
+# Extracted game data & local save files
+data/
+game-data/
+*.xml.gz
+
+# IDE & agent configuration
+.vs/
+.vscode/
+.idea/
+.agents/
+*.sln
+*.slnx
+*.vcxproj*
